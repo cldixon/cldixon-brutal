@@ -1,14 +1,14 @@
 # CLAUDE.md
 
-This repo deploys one Brutal instance: the reference one at https://brutal.cldixon.dev (Worker
-`brutal`, D1 `brutal`, already claimed). It holds only the owner's settings; the code is the
-published `@brutal-ai/server` package, built and released from `cldixon/brutal`, whose
-CLAUDE.md and handoff doc describe Brutal itself. Change Brutal there, never here.
+This repo deploys one Brutal instance: https://brutal.cldixon.dev (Worker `cldixon-brutal`, D1
+`cldixon-brutal-accounts`). It holds only settings: the code is the published `@brutal-ai/server`
+package, built and released from `cldixon/brutal`. Change Brutal there, never here.
 
-- `brutal.config.json`: the settings (`brutal-server setup` rewrites it).
+- `brutal.config.json`: the settings. `bun run setup` writes `access`; don't edit it by hand. The
+  owner's email is not here (the repo is public): it is in the instance's database.
 - Deploys: every push to `main` (`.github/workflows/deploy.yml`, with the repo secret
-  `CLOUDFLARE_API_TOKEN`), or `bun run deploy`. Never run `bun run secrets`: the instance is
-  claimed, and a new setup code would do nothing useful.
-- Updating Brutal: `bun update @brutal-ai/server`, commit the lockfile, push.
+  `CLOUDFLARE_API_TOKEN`), or `bun run deploy`.
+- Updating Brutal: `bun run update`, commit `package.json` and `bun.lock`, push.
+- Never run `bun run destroy` unless the owner asks: it deletes every report.
 - bun for everything; set `CF_SEND_TELEMETRY=false`. Do not create or delete Cloudflare
   resources without asking.

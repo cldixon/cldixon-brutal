@@ -3,15 +3,24 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "setup": "brutal-server setup",
-    "deploy": "brutal-server deploy",
-    "dev": "brutal-server dev",
-    "secrets": "brutal-server secrets",
-    "access": "brutal-server access"
+    "brutal": "brutal",
+    "setup": "brutal setup",
+    "test": "brutal test",
+    "projects": "brutal projects",
+    "keys": "brutal keys",
+    "status": "brutal status",
+    "deploy": "brutal deploy",
+    "update": "brutal update",
+    "logs": "brutal logs",
+    "secrets": "brutal secrets",
+    "access": "brutal access",
+    "ci": "brutal ci",
+    "dev": "brutal dev",
+    "destroy": "brutal destroy"
   },
   "dependencies": {
-    "@brutal-ai/server": "^0.2.0",
+    "@brutal-ai/server": "0.4.0",
     "cf": "1.0.0-beta.28",
-    "wrangler": "^4.149.0"
+    "wrangler": "4.158.0"
   }
 }
