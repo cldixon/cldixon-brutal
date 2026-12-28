@@ -1,11 +1,9 @@
 {
-  "worker": "brutal",
+  "worker": "cldixon-brutal",
   "domain": "brutal.cldixon.dev",
+  "title": "Brutal",
   "access": {
-    "emails": [
-      "cl_dixon@icloud.com"
-    ],
     "team": "tempra-admin.cloudflareaccess.com",
-    "aud": "d9b6c34b232c3bb96cde51fab964d150a063bdb76577f7b3a3840e4b47434a31"
+    "aud": "97d5cd066637c310e56da7622c9c7f5cf947d165e2c5f85605368d0287c6ba77"
   }
 }
