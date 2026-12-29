@@ -6,7 +6,7 @@ repository. It holds only settings (`brutal.config.json`); the code is
 [cldixon/brutal](https://github.com/cldixon/brutal).
 
 This is a folder as `bun create brutal-ai` makes it, so it is also an example of one. To make your
-own, see [thatsbrutal.fyi/docs/install](https://thatsbrutal.fyi/docs/install).
+own, see [thatsbrutal.fyi/docs/deploy](https://thatsbrutal.fyi/docs/deploy).
 
 - **Deploy**: push to `main` (the repository secret `CLOUDFLARE_API_TOKEN`), or `bun run deploy`.
 - **Update**: `bun run update`, then commit `package.json` and `bun.lock`.
