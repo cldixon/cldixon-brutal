@@ -1,0 +1,15 @@
+# When a new Brutal is released, GitHub opens a pull request here that updates to it. Merging it
+# deploys it. Delete this file to update only by hand, with `bun run update`.
+version: 2
+updates:
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: daily
+    # cf and wrangler follow by themselves: `brutal deploy` installs the ones a release needs.
+    allow:
+      - dependency-name: "@brutal-ai/server"
+    # Dependabot waits three days after a release unless told otherwise.
+    cooldown:
+      default-days: 3
+      exclude: ["@brutal-ai/server"]
