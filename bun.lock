@@ -5,14 +5,14 @@
     "": {
       "name": "cldixon-brutal",
       "dependencies": {
-        "@brutal-ai/server": "0.4.2",
+        "@brutal-ai/server": "0.5.0",
         "cf": "1.0.0-beta.28",
         "wrangler": "4.158.0",
       },
     },
   },
   "packages": {
-    "@brutal-ai/server": ["@brutal-ai/server@0.4.2", "", { "peerDependencies": { "cf": "1.0.0-beta.28", "wrangler": "4.158.0" }, "bin": { "brutal": "cli.js" } }, "sha512-aF91Zu3lwhbBOGJLDrq17ObVPt4aOpob3kn62qfhM53pVZiiHCHD6M4UwYRn2qc79Q9k32Cf+bllOCQh42yJjw=="],
+    "@brutal-ai/server": ["@brutal-ai/server@0.5.0", "", { "peerDependencies": { "cf": "1.0.0-beta.28", "wrangler": "4.158.0" }, "bin": { "brutal": "cli.js" } }, "sha512-r5gZsr0SGsskT2lgcNwU1sSfU34UjIbokRdKnIPuZestg2srcEtWaypdzK/Wp8w9vj6QgjVwdRPwQAvZrE+AOQ=="],
 
     "@cloudflare/build-output-utils": ["@cloudflare/build-output-utils@0.9.10", "", { "dependencies": { "@cloudflare/config": "0.30.2" } }, "sha512-9F6RSV0FJnF0zQLIoMVgxc0ub57FrZBGKZ8oUQHyVAbbjodlcIHk0BF5fd3B89N/Y4cE+FSqzWfpq3RzFy3tjA=="],
 
