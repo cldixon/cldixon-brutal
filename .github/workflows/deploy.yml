@@ -2,7 +2,8 @@ name: Deploy
 
 # Deploys this Brutal instance on every push to main, once the repository has the secrets
 # CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID (`bun run ci` makes the token and sets both).
-# Without them it skips with a notice.
+# Without them it skips with a notice. After each deploy it files, reads and deletes a test report;
+# if that fails, it puts back the version that ran before, and this run fails.
 on:
   push:
     branches: [main]
@@ -39,4 +40,4 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: bun run deploy
+        run: bun run deploy --check
